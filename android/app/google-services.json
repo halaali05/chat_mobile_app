@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "384008593714",
+    "project_id": "messageme-app-f06d1",
+    "storage_bucket": "messageme-app-f06d1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:384008593714:android:25557a9fdea894f28c772b",
+        "android_client_info": {
+          "package_name": "at.hajali.chat_mobile_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBTUc6vmMWk5BKPfJzhZv1GdrJw6bmA24I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
